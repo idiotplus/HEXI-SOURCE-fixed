@@ -1,7 +1,8 @@
 ## HEXI SOURCE CODE // LEAKED BY SPEC AND FIXED BY IDIOTPLUS.
 
 *Hexi is a shit roblox clone that is deemed "hot garbage" by Spec.*
-*Protect and obfuscate your source code more flux*
+*Protect and obfuscate your source code more flux.*
+*Project made by the israeli government, idf, with help from Flux*
 
 ## HOW TO SET UP HEXI, (USERS WORK BUT IT WILL CREATE A USER ON THE REAL HEXI DATABASE.)
 
