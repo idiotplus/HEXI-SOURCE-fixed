@@ -1,19 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>
-(function(){
-  try {
-    if (localStorage.getItem('hexiBetaUnlocked') !== 'true') {
-      window.location.replace('uhoh.html');
-    }
-  } catch(e) {
-    window.location.replace('uhoh.html');
-  }
-})();
-</script>
-
-    <script>(function(){if(!localStorage.getItem("hexi_username")){window.location.href="login.html";}})();</script>
+<script>(function(){if(!localStorage.getItem("hexi_username")){window.location.href="login.html";}})();</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hexi - Parts Builder</title>
@@ -1310,7 +1298,20 @@
             if (el) el.textContent = String(partsAddedCount);
         }
 
+        // Minimum time between placements. Without this, holding the button
+        // down or clicking fast drops a stack of near-identical blocks on
+        // top of each other in the same spot - which z-fights (flickers
+        // colors), can trap/clip the camera inside the pile, and can shove
+        // players out of bounds as collision code fights multiple
+        // overlapping blocks at once.
+        const ADD_PART_COOLDOWN_MS = 400;
+        let lastAddPartTime = 0;
+
         function addPart() {
+            const now = performance.now();
+            if (now - lastAddPartTime < ADD_PART_COOLDOWN_MS) return;
+            lastAddPartTime = now;
+
             // Place it out in front of wherever you're currently facing.
             const forwardX = -Math.sin(cameraAzimuth);
             const forwardZ = -Math.cos(cameraAzimuth);
