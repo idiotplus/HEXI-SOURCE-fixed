@@ -3,6 +3,7 @@
 This repo hosts the old source code of the Hexi site from August 20th 2026. This Repo contains website files and the game Parts Builder, + a patching guide for this client.
 
 > Quick Note: Flux may not like this and could request a DMCA takedown, so fork this Repo before it's too late!
+> 
 > Another Quick Note: This repo may be updated to contain new files or updated files that have bug fixes and etc, so archive as many versions as you want.
 
 ## How to setup and play offline
