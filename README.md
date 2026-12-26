@@ -5,6 +5,11 @@ This repo hosts the old source code of the Hexi site from August 20th 2026. This
 > Quick Note: Flux may not like this and could request a DMCA takedown, so fork this Repo before it's too late!
 > 
 > Another Quick Note: This repo may be updated to contain new files or updated files that have bug fixes and etc, so archive as many versions as you want.
+## What you need to get started with the guide
+
+1. A brain
+2. Notepad or VS Code (VS Code is recommended because it has Live Server)
+3. A Supabase account
 
 ## How to setup and play offline
 
